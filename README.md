@@ -98,6 +98,6 @@ flutter test
 
 - Replace the heuristic analyzer with richer ML-based signals.
 - Expand transition strategies by device tier.
-- Add deterministic segment selection and smarter pacing rules.
+- Refine segment selection with stronger determinism and pacing rules.
 - Upgrade export presets for social platforms (9:16, 1:1, 16:9).
 - Replace simulated pipeline parts with fully optimized FFmpeg pipelines.
