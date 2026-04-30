@@ -6,7 +6,7 @@ Clipzy is a Flutter app that turns long videos into short highlight reels and vi
 
 - **Input**: one long video.
 - **Output**: a short reel or three viral clips built from the strongest moments.
-- **Duration rule**: target length is `min(videoLength / 3, 90 seconds)` (with a 1s minimum for very short sources).
+- **Duration rule**: target length is `min(video length / 3, 90 seconds)` (with a 1s minimum for very short sources).
 - **Priority**: fast, reliable, on-device processing.
 
 ## What’s Included Today
